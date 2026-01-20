@@ -63,7 +63,7 @@ Developing **job-ready data engineering skills** through hands-on projects and s
   <a href="https://github.com/FroribertN" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/your-profile" target="_blank">
+  <a href="https://linkedin.com/in/froribert-niyonkuru" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://www.facebook.com/froribert.niyonkuru" target="_blank">
